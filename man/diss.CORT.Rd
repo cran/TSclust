@@ -59,7 +59,7 @@ The computed distance.
 \references{
 Chouakria-Douzal, A. and Nagabhushan P. N. (2007) Adaptive dissimilarity index for measuring time series proximity. \emph{Adv. Data Anal. Classif.}, \bold{1(1)}, 5--21.
 
-Montero, P and Vilar, J.A. (2014) \emph{TSclust: An R Package for Time Series Clustering.}  Journal of Statistical Software, 62(1), 1-43. \doi{doi:10.18637/jss.v062.i01}
+Montero, P and Vilar, J.A. (2014) \emph{TSclust: An R Package for Time Series Clustering.}  Journal of Statistical Software, 62(1), 1-43. \doi{10.18637/jss.v062.i01}
 
 }
 \author{
@@ -69,7 +69,7 @@ Pablo Montero Manso, José Antonio Vilar.
 %% ~Make other sections like Warning with \section{Warning }{....} ~
 
 \seealso{
-\code{\link{diss.COR}}, \code{\link{diss.DTWARP}}, \code{\link{diss.FRECHET}}, \code{\link[longitudinalData]{distFrechet}}, \code{\link[dtw]{dtw}}.
+\code{\link{diss.COR}}, \code{\link{diss.DTWARP}}, \code{\link{diss.FRECHET}}, \code{\link[dtw]{dtw}}.
 %% ~~objects to See Also as \code{\link{help}}, ~~~
 }
 \examples{

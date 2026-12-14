@@ -1,3 +1,9 @@
+1.3.3   * Compute discrete Frechet distances in TSclust to remove the
+          dependency on longitudinalData and its dependency on clv.
+          The function no longer prints intermediate matrices.
+
+        * Correct help links and add regression tests for Frechet distances.
+
 1.3.2   * Fixing problems and links in man pages
 1.3.1   * Adding a temporary fix to the wavelet function not supported
 1.3     * Adding functionalities from the forecast package to the diss.PRED functio

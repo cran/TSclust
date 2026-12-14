@@ -43,7 +43,7 @@ The computed distance.
 Piccolo, D. (1990) A distance measure for classifying arima models. \emph{J. Time Series
 Anal.}, \bold{11(2)}, 153--164.
 
-Montero, P and Vilar, J.A. (2014) \emph{TSclust: An R Package for Time Series Clustering.}  Journal of Statistical Software, 62(1), 1-43. \doi{doi:10.18637/jss.v062.i01}
+Montero, P and Vilar, J.A. (2014) \emph{TSclust: An R Package for Time Series Clustering.}  Journal of Statistical Software, 62(1), 1-43. \doi{10.18637/jss.v062.i01}
 
 }
 

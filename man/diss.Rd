@@ -40,7 +40,7 @@ Methods that have arguments that require one value per time series in \code{seri
 \item "CORT" Temporal Correlation and Raw values method. See \code{\link{diss.CORT}}.
 \item "DTWARP" Dynamic Time Warping method. See \code{\link{diss.DTWARP}}.
 \item "DWT" Discrete wavelet transform method. See \code{\link{diss.DWT}}.
-\item "EUCL" Euclidean distance. See \code{\link{diss.EUCL}}. For many more convetional distances, see \code{link[stats]{dist}}, though you may need to transpose the dataset.
+\item "EUCL" Euclidean distance. See \code{\link{diss.EUCL}}. For many more convetional distances, see \code{\link[stats]{dist}}, though you may need to transpose the dataset.
 \item "FRECHET" Frechet distance. See \code{\link{diss.FRECHET}}.
 \item "INT.PER" Integrate Periodogram-based method. See \code{\link{diss.INT.PER}}.
 \item "NCD" Normalized Compression Distance. See \code{\link{diss.NCD}}.
@@ -61,7 +61,7 @@ Some methods produce additional output, see their respective documentation pages
 }
 
 \references{
-Montero, P and Vilar, J.A. (2014) \emph{TSclust: An R Package for Time Series Clustering.}  Journal of Statistical Software, 62(1), 1-43. \doi{doi:10.18637/jss.v062.i01}
+Montero, P and Vilar, J.A. (2014) \emph{TSclust: An R Package for Time Series Clustering.}  Journal of Statistical Software, 62(1), 1-43. \doi{10.18637/jss.v062.i01}
 }
 
 \author{

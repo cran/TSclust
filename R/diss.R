@@ -1338,11 +1338,38 @@ diss.EUCL <- function(x, y) {
 diss.DTWARP <- function(x,y,...) {
     dtw(x,y, ...)$distance
 }
-diss.FRECHET <- function(x,y,...) {
-    abscissex = 1:length(x)
-    abscissey = 1:length(y)
-    distFrechet(abscissex,x,abscissey,y, ...)
+
+diss.FRECHET <- function(x, y, timeScale = 0.1, FrechetSumOrMax = "max") {
+    if (!is.numeric(timeScale) || length(timeScale) != 1L || !is.finite(timeScale))
+        stop("timeScale must be a finite number")
+    combine <- match.fun(FrechetSumOrMax)
+
+    # Drop missing observations without closing the gaps on the time axis.
+    ix <- which(!is.na(x))
+    iy <- which(!is.na(y))
+    if (!length(ix) || !length(iy))
+        stop("Each series must contain at least one observation")
+    x <- as.numeric(x[ix])
+    y <- as.numeric(y[iy])
+    tx <- ix * timeScale
+    ty <- iy * timeScale
+
+    # Only the previous row is needed. An infinite border makes the
+    # first pair the only possible starting point of the alignment.
+    n <- length(y)
+    previous <- c(0, rep(Inf, n))
+    for (i in seq_along(x)) {
+        cost <- sqrt((tx[i] - ty)^2 + (x[i] - y)^2)
+        current <- c(Inf, numeric(n))
+        for (j in seq_along(y)) {
+            best <- min(previous[j], previous[j + 1L], current[j])
+            current[j + 1L] <- combine(best, cost[j])
+        }
+        previous <- current
+    }
+    previous[n + 1L]
 }
+
 diss.PDC <- function(x,y, ...) {
     pdcDist(cbind(x,y), ...)
 }

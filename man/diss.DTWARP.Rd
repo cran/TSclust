@@ -22,7 +22,7 @@ diss.DTWARP(x, y, ...)
 %%     ~~Describe \code{y} here~~
 }
 \item{\dots}{
-  Additional parameters for the function. See \code{link[dtw]{dtw}}.
+  Additional parameters for the function. See \code{\link[dtw]{dtw}}.
 }
 
 }
@@ -39,7 +39,7 @@ The computed distance.
 
 
 \seealso{
- \code{\link{diss}}, \code{link[dtw]{dtw}}
+ \code{\link{diss}}, \code{\link[dtw]{dtw}}
 %% ~~objects to See Also as \code{\link{help}}, ~~~
 }
 \examples{

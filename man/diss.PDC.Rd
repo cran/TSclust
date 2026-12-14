@@ -22,7 +22,7 @@ diss.PDC(x, y, ...)
 %%     ~~Describe \code{y} here~~
 }
 \item{\dots}{
-  Additional parameters for the function. See \code{link[pdc]{pdcDist}}.
+  Additional parameters for the function. See \code{\link[pdc]{pdcDist}}.
 }
 
 }
@@ -39,7 +39,7 @@ The computed distance.
 
 
 \seealso{
- \code{\link{diss}}, \code{link[pdc]{pdcDist}}
+ \code{\link{diss}}, \code{\link[pdc]{pdcDist}}
 %% ~~objects to See Also as \code{\link{help}}, ~~~
 }
 \examples{
